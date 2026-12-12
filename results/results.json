@@ -34,9 +34,9 @@
   },
   "ops_replay_heart": {
     "n_stream": 108,
-    "mean_latency_ms": 1.4966061999989695,
-    "p95_latency_ms": 2.5447798874985494,
-    "wall_s": 0.14405461800004105,
+    "mean_latency_ms": 0.16764028333350703,
+    "p95_latency_ms": 0.2883309124975142,
+    "wall_s": 0.01645637599995098,
     "empirical_coverage": 0.9907407407407407,
     "decision_counts": {
       "abstain_review": 80,
@@ -48,9 +48,9 @@
   },
   "ops_replay_acute": {
     "n_stream": 34,
-    "mean_latency_ms": 0.6674418375041569,
-    "p95_latency_ms": 1.1408282824999103,
-    "wall_s": 0.023101713000073687,
+    "mean_latency_ms": 0.35064482500217764,
+    "p95_latency_ms": 0.5777228850013215,
+    "wall_s": 0.010439593999990393,
     "empirical_coverage": 0.7941176470588235,
     "decision_counts": {
       "triage_high": 27,
